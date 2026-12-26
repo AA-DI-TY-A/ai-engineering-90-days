@@ -1,0 +1,9 @@
+---Checking Environment---
+Hello Aditya
+Your python version is: 3.14.4
+Your OS is: Darwin 25.6.0
+OK      projects
+OK      day03
+OK      day03/helloai.py
+OK      README.md
+OK      .gitignore

@@ -5,8 +5,8 @@ import argparse
 import sys
 
 print("---Checking Environment---")
-name = input("Enter your name: ")
-print("Hello", {name})
+name = "Aditya"
+print("Hello", name)
 
 print("Your python version is:", platform.python_version())
 print("Your OS is:", platform.system(), platform.release())
