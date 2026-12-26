@@ -9,12 +9,17 @@ print("Hello", {name})
 print("Your python version is:", platform.python_version())
 print("Your OS is:", platform.system(), platform.release())
 
-if Path("projects").is_dir():
-    print("OK      projects/")
-else:
-    print("MISSING projects/")
+folders = ["projects", "day03"]
+files = ["day03/helloai.py", "README.md", ".gitignore"]
 
-if Path("day03/hello_ai.py").is_file():
-    print("OK      day03/helloai.py")
-else:
-    print("MISSING day03/helloai.py")
+for folder in folders:
+    if Path(folder).is_dir():
+        print("OK     ", folder)
+    else:
+        print("MISSING", folder)
+
+for file in files:
+    if Path(file).is_file():
+        print("OK     ", file)
+    else:
+        print("MISSING", file)
