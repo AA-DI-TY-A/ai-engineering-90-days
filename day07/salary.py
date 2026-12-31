@@ -3,8 +3,18 @@
 name = input("Your name:")
 
 salary_text = input("Your salary (in AUD): ") 
-salary = float(salary_text)
 
+try:
+    salary = float(salary_text)
+except ValueError:
+    print("Invalid salary input. Please enter a numeric value.")
+    raise SystemExit
+
+is_valid = salary > 0
+if not is_valid:
+    print("Salary must be greater than 0.")
+    raise SystemExit
+    
 #Total Working Weeks in a Year
 weeks = 52
 
